@@ -1,0 +1,16 @@
+{
+  "name": "信男國際貿易經營看板",
+  "short_name": "信男看板",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eff4f8",
+  "theme_color": "#102c4a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
